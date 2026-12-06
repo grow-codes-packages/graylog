@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/graylog/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump the rust group across 2 directories with 3 updates ([#26](https://github.com/grow-codes-packages/graylog/issues/26)) ([a7962b8](https://github.com/grow-codes-packages/graylog/commit/a7962b89ab049d528d088d31426736536a671e4a))
+
 ## [0.2.0](https://github.com/grow-codes-packages/graylog/compare/rust-v0.1.2...rust-v0.2.0) (2026-11-20)
 
 

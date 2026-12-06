@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/graylog/compare/java-v0.2.0...java-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **java:** Bump org.apache.maven:apache-maven from 3.10.1 to 3.10.2 in /java in the java group across 1 directory ([#25](https://github.com/grow-codes-packages/graylog/issues/25)) ([8ac977b](https://github.com/grow-codes-packages/graylog/commit/8ac977b1981c3aa18875496d8c68279809c7f592))
+
 ## [0.2.0](https://github.com/grow-codes-packages/graylog/compare/java-v0.1.2...java-v0.2.0) (2026-11-20)
 
 
