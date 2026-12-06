@@ -240,7 +240,7 @@ async function h2(handler: Handler, secure?: { cert: Buffer; key: Buffer }): Pro
     stream.on("end", () => {
       const body = Buffer.concat(chunks);
       requests.push({ headers, body });
-      handler(stream, headers, body);
+      handler(stream as ServerHttp2Stream, headers, body);
     });
     stream.on("error", () => undefined);
   });
